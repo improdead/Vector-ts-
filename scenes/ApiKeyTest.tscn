@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://generated_1760829933432"]
+
+[node name="Main" type="Node2D"]
+
+[node name="Sprite" type="Sprite2D" parent="Main"]
+texture = "res://path_to_texture.png"

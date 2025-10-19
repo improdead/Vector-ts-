@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://generated_1760826461941"]
+
+[node name="Player" type="CharacterBody2D" parent="."]
+position = "Vector2(100, 300)"
+rotation = 0
+
+[node name="Pipes" type="RigidBody2D" parent="."]
+position = "Vector2(500, 300)"
+rotation = 0
+
+[node name="Background" type="Sprite2D" parent="."]
+position = "Vector2(0, 0)"
+rotation = 0

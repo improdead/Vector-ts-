@@ -1,0 +1,25 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Godot AI Backend Integration"
+config/description="Test project for AI-powered scene and script generation"
+run/main_scene="res://test_scene.tscn"
+config/features=PackedStringArray("4.5", "Forward Plus")
+config/icon="res://icon.svg"
+
+[autoload]
+
+BackendAPI="*res://addons/backend_api/backend_api_client.gd"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/backend_integration/plugin.cfg")

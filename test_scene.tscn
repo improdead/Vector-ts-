@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://test_api_example.gd" id="1"]
+
+[node name="TestScene" type="Node"]
+script = ExtResource("1")
+
+[node name="Label" type="Label" parent="."]
+offset_right = 400.0
+offset_bottom = 100.0
+text = "Backend API Integration Test
+Open the Output panel to see results"
+horizontal_alignment = 1
+vertical_alignment = 1
+

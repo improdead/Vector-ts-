@@ -1,0 +1,974 @@
+{
+    "AR": "ar",
+    "ARCOM": "$AR $ARFLAGS $TARGET $SOURCES",
+    "ARCOMSTR": "\u001b[34mLinking Static Library \u001b[1m$TARGET\u001b[22;23;24;29m ...\u001b[0m",
+    "ARFLAGS": [
+        "rc"
+    ],
+    "AS": "as",
+    "ASCOM": "$AS $ASFLAGS -o $TARGET $SOURCES",
+    "ASFLAGS": [
+        "-arch",
+        "arm64",
+        "-mmacosx-version-min=11.0"
+    ],
+    "ASPPCOM": "$CC $ASPPFLAGS $CPPFLAGS $_CPPDEFFLAGS $_CPPINCFLAGS -c -o $TARGET $SOURCES",
+    "ASPPFLAGS": "$ASFLAGS",
+    "BUILDERS": {
+        "CFile": "<<non-serializable: CompositeBuilder>>",
+        "CXXFile": "<<non-serializable: CompositeBuilder>>",
+        "CopyAs": "<<non-serializable: BuilderBase>>",
+        "CopyTo": "<<non-serializable: BuilderBase>>",
+        "GLES3_GLSL": "<<non-serializable: BuilderBase>>",
+        "GLSL_HEADER": "<<non-serializable: BuilderBase>>",
+        "JarFile": "<<non-serializable: BuilderBase>>",
+        "JavaClassDir": "<<non-serializable: BuilderBase>>",
+        "JavaClassFile": "<<non-serializable: BuilderBase>>",
+        "JavaFile": "<<non-serializable: CompositeBuilder>>",
+        "Library": "<<non-serializable: BuilderBase>>",
+        "LoadableModule": "<<non-serializable: BuilderBase>>",
+        "M4": "<<non-serializable: BuilderBase>>",
+        "Object": "<<non-serializable: CompositeBuilder>>",
+        "Program": "<<non-serializable: BuilderBase>>",
+        "ProgramAllAtOnce": "<<non-serializable: BuilderBase>>",
+        "RD_GLSL": "<<non-serializable: BuilderBase>>",
+        "RMIC": "<<non-serializable: BuilderBase>>",
+        "RPCGenClient": "<<non-serializable: BuilderBase>>",
+        "RPCGenHeader": "<<non-serializable: BuilderBase>>",
+        "RPCGenService": "<<non-serializable: BuilderBase>>",
+        "RPCGenXDR": "<<non-serializable: BuilderBase>>",
+        "SharedLibrary": "<<non-serializable: BuilderBase>>",
+        "SharedObject": "<<non-serializable: CompositeBuilder>>",
+        "StaticLibrary": "<<non-serializable: BuilderBase>>",
+        "StaticObject": "<<non-serializable: CompositeBuilder>>",
+        "Substfile": "<<non-serializable: BuilderBase>>",
+        "Tar": "<<non-serializable: BuilderBase>>",
+        "Textfile": "<<non-serializable: BuilderBase>>",
+        "Zip": "<<non-serializable: BuilderBase>>"
+    },
+    "CC": "clang",
+    "CCCOM": "$CC -o $TARGET -c $CFLAGS $CCFLAGS $_CCCOMCOM $SOURCES",
+    "CCCOMSTR": "\u001b[34mCompiling \u001b[1m$SOURCE\u001b[22;23;24;29m ...\u001b[0m",
+    "CCDEPFLAGS": "-MMD -MF ${TARGET}.d",
+    "CCFLAGS": [
+        "-arch",
+        "arm64",
+        "-mmacosx-version-min=11.0",
+        "-ffp-contract=off",
+        "-fobjc-arc",
+        "-isysroot",
+        "$MACOS_SDK_PATH",
+        "-fcolor-diagnostics",
+        "$OPTIMIZELEVEL",
+        "$WARNLEVEL",
+        "-Wshadow-field-in-constructor",
+        "-Wshadow-uncaptured-local",
+        "-Wno-ordered-compare-function-pointers",
+        "-Wenum-conversion"
+    ],
+    "CCVERSION": "17.0.0",
+    "CFILESUFFIX": ".c",
+    "CFLAGS": [
+        "-std=gnu17"
+    ],
+    "CONFIGUREDIR": "#/.sconf_temp",
+    "CONFIGURELOG": "#/config.log",
+    "COPYSTR": "Copy file(s): \"$SOURCES\" to \"$TARGETS\"",
+    "CPPDEFINES": "<<non-serializable: deque>>",
+    "CPPDEFPREFIX": "-D",
+    "CPPDEFSUFFIX": "",
+    "CPPFLAGS": [
+        "-isystem",
+        "thirdparty/glad"
+    ],
+    "CPPPATH": [
+        "#thirdparty/freetype//include",
+        "#thirdparty/libpng/",
+        "#thirdparty/accesskit/include",
+        "#thirdparty/zstd/",
+        "#thirdparty/zlib/",
+        "#thirdparty/clipper2/include",
+        "#thirdparty/brotli/include",
+        "#thirdparty/spirv-cross",
+        "#thirdparty/angle/include",
+        "#platform/macos",
+        "#"
+    ],
+    "CPPSUFFIXES": [
+        ".c",
+        ".C",
+        ".cxx",
+        ".cpp",
+        ".c++",
+        ".cc",
+        ".h",
+        ".H",
+        ".hxx",
+        ".hpp",
+        ".hh",
+        ".F",
+        ".fpp",
+        ".FPP",
+        ".m",
+        ".mm",
+        ".S",
+        ".spp",
+        ".SPP",
+        ".sx"
+    ],
+    "CXX": "clang++",
+    "CXXCOM": "$CXX -o $TARGET -c $CXXFLAGS $CCFLAGS $_CCCOMCOM $SOURCES",
+    "CXXCOMSTR": "\u001b[34mCompiling \u001b[1m$SOURCE\u001b[22;23;24;29m ...\u001b[0m",
+    "CXXFILESUFFIX": ".cc",
+    "CXXFLAGS": [
+        "-std=gnu++17",
+        "-fno-exceptions"
+    ],
+    "CXXVERSION": "17.0.0",
+    "DC": "dmd",
+    "DCOM": "$DC $_DINCFLAGS $_DVERFLAGS $_DDEBUGFLAGS $_DFLAGS $_DI_FLAGS -c -of$TARGET $SOURCES",
+    "DDEBUG": [],
+    "DDEBUGPREFIX": "-debug=",
+    "DDEBUGSUFFIX": "",
+    "DFILESUFFIX": ".d",
+    "DFLAGPREFIX": "-",
+    "DFLAGS": [],
+    "DFLAGSUFFIX": "",
+    "DINCPREFIX": "-I",
+    "DINCSUFFIX": "",
+    "DI_FILE_DIR": "",
+    "DI_FILE_DIR_PREFIX": "-Hd=",
+    "DI_FILE_DIR_SUFFFIX": "",
+    "DI_FILE_SUFFIX": ".di",
+    "DLIB": "ar cr",
+    "DLIBCOM": "$DLIB $_DLIBFLAGS $TARGET $SOURCES $_DLIBFLAGS",
+    "DLIBDIRPREFIX": "-L-L",
+    "DLIBDIRSUFFIX": "",
+    "DLIBFLAGPREFIX": "-",
+    "DLIBFLAGSUFFIX": "",
+    "DLIBLINKPREFIX": "-L-l",
+    "DLIBLINKSUFFIX": "",
+    "DLINK": "$DC",
+    "DLINKCOM": "$DLINK -of$TARGET $DLINKFLAGS $__DRPATH $SOURCES $_DLIBDIRFLAGS $_DLIBFLAGS",
+    "DLINKFLAGS": [],
+    "DPATH": [
+        "#/"
+    ],
+    "DRPATHPREFIX": "-L-rpath,",
+    "DRPATHSUFFIX": "",
+    "DSUFFIXES": [
+        ".d"
+    ],
+    "DVERPREFIX": "-version=",
+    "DVERSIONS": [],
+    "DVERSUFFIX": "",
+    "Dir": "<<non-serializable: Variable_Method_Caller>>",
+    "Dirs": "<<non-serializable: Variable_Method_Caller>>",
+    "ENV": {
+        "PATH": "/Users/dekai/.local/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/Library/Apple/usr/bin:/opt/homebrew/bin:/Users/dekai/.cursor/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts:/opt/bin:/snap/bin",
+        "PATHOSX": "/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/opt/homebrew/bin:/Library/Apple/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin",
+        "PKG_CONFIG_PATH": "None",
+        "TERM": "xterm-256color"
+    },
+    "ESCAPE": "<<non-serializable: function>>",
+    "F03": "gfortran",
+    "F03COM": "$F03 -o $TARGET -c $FORTRANCOMMONFLAGS $F03FLAGS $_F03INCFLAGS $_FORTRANMODFLAG $SOURCES",
+    "F03FLAGS": [],
+    "F03PPCOM": "$F03 -o $TARGET -c $FORTRANCOMMONFLAGS $F03FLAGS $CPPFLAGS $_CPPDEFFLAGS $_F03INCFLAGS $_FORTRANMODFLAG $SOURCES",
+    "F08": "gfortran",
+    "F08COM": "$F08 -o $TARGET -c $FORTRANCOMMONFLAGS $F08FLAGS $_F08INCFLAGS $_FORTRANMODFLAG $SOURCES",
+    "F08FLAGS": [],
+    "F08PPCOM": "$F08 -o $TARGET -c $FORTRANCOMMONFLAGS $F08FLAGS $CPPFLAGS $_CPPDEFFLAGS $_F08INCFLAGS $_FORTRANMODFLAG $SOURCES",
+    "F77": "gfortran",
+    "F77COM": "$F77 -o $TARGET -c $FORTRANCOMMONFLAGS $F77FLAGS $_F77INCFLAGS $SOURCES",
+    "F77FLAGS": [],
+    "F77PPCOM": "$F77 -o $TARGET -c $FORTRANCOMMONFLAGS $F77FLAGS $CPPFLAGS $_CPPDEFFLAGS $_F77INCFLAGS $SOURCES",
+    "F90": "gfortran",
+    "F90COM": "$F90 -o $TARGET -c $FORTRANCOMMONFLAGS $F90FLAGS $_F90INCFLAGS $_FORTRANMODFLAG $SOURCES",
+    "F90FLAGS": [],
+    "F90PPCOM": "$F90 -o $TARGET -c $FORTRANCOMMONFLAGS $F90FLAGS $CPPFLAGS $_CPPDEFFLAGS $_F90INCFLAGS $_FORTRANMODFLAG $SOURCES",
+    "F95": "gfortran",
+    "F95COM": "$F95 -o $TARGET -c $FORTRANCOMMONFLAGS $F95FLAGS $_F95INCFLAGS $_FORTRANMODFLAG $SOURCES",
+    "F95FLAGS": [],
+    "F95PPCOM": "$F95 -o $TARGET -c $FORTRANCOMMONFLAGS $F95FLAGS $CPPFLAGS $_CPPDEFFLAGS $_F95INCFLAGS $_FORTRANMODFLAG $SOURCES",
+    "FILE_ENCODING": "utf-8",
+    "FORTRAN": "gfortran",
+    "FORTRANCOM": "$FORTRAN -o $TARGET -c $FORTRANCOMMONFLAGS $FORTRANFLAGS $_FORTRANINCFLAGS $_FORTRANMODFLAG $SOURCES",
+    "FORTRANFLAGS": [],
+    "FORTRANMODDIR": "",
+    "FORTRANMODDIRPREFIX": "-J",
+    "FORTRANMODDIRSUFFIX": "",
+    "FORTRANMODPREFIX": "",
+    "FORTRANMODSUFFIX": ".mod",
+    "FORTRANPPCOM": "$FORTRAN -o $TARGET -c $FORTRANCOMMONFLAGS $FORTRANFLAGS $CPPFLAGS $_CPPDEFFLAGS $_FORTRANINCFLAGS $_FORTRANMODFLAG $SOURCES",
+    "FORTRANSUFFIXES": [
+        ".f",
+        ".for",
+        ".ftn",
+        ".fpp",
+        ".FPP",
+        ".F",
+        ".FOR",
+        ".FTN",
+        ".f77",
+        ".F77",
+        ".f90",
+        ".F90",
+        ".f95",
+        ".F95",
+        ".f03",
+        ".F03",
+        ".f08",
+        ".F08"
+    ],
+    "FRAMEWORKPATH": [],
+    "FRAMEWORKPATHPREFIX": "-F",
+    "FRAMEWORKS": [],
+    "File": "<<non-serializable: Variable_Method_Caller>>",
+    "GENCOMSTR": "\u001b[34mGenerating \u001b[1m$TARGET\u001b[22;23;24;29m ...\u001b[0m",
+    "HOST_ARCH": "arm64",
+    "HOST_OS": "darwin",
+    "IDLSUFFIXES": [
+        ".idl",
+        ".IDL"
+    ],
+    "INCF03PREFIX": "-I",
+    "INCF03SUFFIX": "",
+    "INCF08PREFIX": "-I",
+    "INCF08SUFFIX": "",
+    "INCF77PREFIX": "-I",
+    "INCF77SUFFIX": "",
+    "INCF90PREFIX": "-I",
+    "INCF90SUFFIX": "",
+    "INCF95PREFIX": "-I",
+    "INCF95SUFFIX": "",
+    "INCFORTRANPREFIX": "-I",
+    "INCFORTRANSUFFIX": "",
+    "INCPREFIX": "-I",
+    "INCSUFFIX": "",
+    "JAR": "jar",
+    "JARCOM": "${TEMPFILE('$_JARCOM','$JARCOMSTR')}",
+    "JARCOMSTR": "\u001b[34mCreating Java Archive \u001b[1m$TARGET\u001b[22;23;24;29m ...\u001b[0m",
+    "JARFLAGS": [
+        "cf"
+    ],
+    "JARSUFFIX": ".jar",
+    "JAVABOOTCLASSPATH": [],
+    "JAVAC": "javac",
+    "JAVACCOM": "${TEMPFILE('$_JAVACCOM','$JAVACCOMSTR')}",
+    "JAVACCOMSTR": "\u001b[34mCompiling \u001b[1m$SOURCE\u001b[22;23;24;29m ...\u001b[0m",
+    "JAVACFLAGS": [],
+    "JAVACLASSPATH": [],
+    "JAVACLASSSUFFIX": ".class",
+    "JAVAINCLUDES": [
+        "/System/Library/Frameworks/JavaVM.framework/Headers/"
+    ],
+    "JAVAPROCESSORPATH": [],
+    "JAVASOURCEPATH": [],
+    "JAVASUFFIX": ".java",
+    "LDMODULE": "$SHLINK",
+    "LDMODULECOM": "$LDMODULE -o ${TARGET} $LDMODULEFLAGS $SOURCES $_LIBDIRFLAGS $_LIBFLAGS $_FRAMEWORKPATH $_FRAMEWORKS $FRAMEWORKSFLAGS",
+    "LDMODULEEMITTER": [
+        "<<non-serializable: function>>",
+        "<<non-serializable: function>>"
+    ],
+    "LDMODULEFLAGS": [
+        "$LINKFLAGS",
+        "-bundle"
+    ],
+    "LDMODULENAME": "${LDMODULEPREFIX}$_get_ldmodule_stem${_LDMODULESUFFIX}",
+    "LDMODULENOVERSIONSYMLINKS": "$SHLIBNOVERSIONSYMLINKS",
+    "LDMODULEPREFIX": "",
+    "LDMODULESUFFIX": "",
+    "LDMODULEVERSION": "$SHLIBVERSION",
+    "LDMODULE_NOVERSION_SYMLINK": "$_get_shlib_dir${LDMODULEPREFIX}$_get_ldmodule_stem${LDMODULESUFFIX}",
+    "LDMODULE_SONAME_SYMLINK": "$_get_shlib_dir$_LDMODULESONAME",
+    "LEX": "flex",
+    "LEXCOM": "$LEX $LEXFLAGS $_LEX_HEADER $_LEX_TABLES -t $SOURCES > $TARGET",
+    "LEXFLAGS": [],
+    "LEX_HEADER_FILE": "",
+    "LEX_TABLES_FILE": "",
+    "LIBDIRPREFIX": "-L",
+    "LIBDIRSUFFIX": "",
+    "LIBEMITTER": [
+        "<<non-serializable: function>>"
+    ],
+    "LIBLINKPREFIX": "-l",
+    "LIBLINKSUFFIX": "",
+    "LIBLITERALPREFIX": "",
+    "LIBPREFIX": "lib",
+    "LIBPREFIXES": [
+        "$LIBPREFIX"
+    ],
+    "LIBS": [
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        [
+            "<<non-serializable: File>>"
+        ],
+        "pthread",
+        "z"
+    ],
+    "LIBSUFFIX": ".macos.editor.arm64.a",
+    "LIBSUFFIXES": [
+        "$LIBSUFFIX",
+        "$SHLIBSUFFIX",
+        ".a",
+        ".dylib"
+    ],
+    "LINESEPARATOR": "\n",
+    "LINK": "$SMARTLINK",
+    "LINKCOM": "$LINK -o $TARGET $LINKFLAGS $__RPATH $SOURCES $_LIBDIRFLAGS $_LIBFLAGS $_FRAMEWORKPATH $_FRAMEWORKS $FRAMEWORKSFLAGS",
+    "LINKCOMSTR": "\u001b[34mLinking Program \u001b[1m$TARGET\u001b[22;23;24;29m ...\u001b[0m",
+    "LINKFLAGS": [
+        "-arch",
+        "arm64",
+        "-mmacosx-version-min=11.0",
+        "-isysroot",
+        "$MACOS_SDK_PATH",
+        "-Wl,-stack_size,0x800000",
+        "-framework",
+        "ForceFeedback",
+        "-framework",
+        "Cocoa",
+        "-framework",
+        "Carbon",
+        "-framework",
+        "AudioUnit",
+        "-framework",
+        "CoreAudio",
+        "-framework",
+        "CoreMIDI",
+        "-framework",
+        "IOKit",
+        "-framework",
+        "GameController",
+        "-framework",
+        "CoreHaptics",
+        "-framework",
+        "CoreVideo",
+        "-framework",
+        "AVFoundation",
+        "-framework",
+        "CoreMedia",
+        "-framework",
+        "QuartzCore",
+        "-framework",
+        "Security",
+        "-framework",
+        "UniformTypeIdentifiers",
+        "-framework",
+        "IOSurface",
+        "-rpath",
+        "@executable_path/../Frameworks",
+        "-rpath",
+        "@executable_path",
+        "-framework",
+        "MetalKit",
+        "-framework",
+        "MetalFX",
+        "-framework",
+        "Metal",
+        "-Wl,-S",
+        "-Wl,-x",
+        "-Wl,-dead_strip",
+        "$OPTIMIZELEVEL"
+    ],
+    "M4": "m4",
+    "M4COM": "cd ${SOURCE.rsrcdir} && $M4 $M4FLAGS < ${SOURCE.file} > ${TARGET.abspath}",
+    "M4FLAGS": [
+        "-E"
+    ],
+    "MACOS_SDK_PATH": "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+    "MAXLINELENGTH": 128072,
+    "NINJA_DEPFILE_PARSE_FORMAT": "gcc",
+    "OBJPREFIX": "",
+    "OBJSUFFIX": ".macos.editor.arm64.o",
+    "OPTIMIZELEVEL": "-O2",
+    "PLATFORM": "darwin",
+    "PROGPREFIX": "",
+    "PROGSUFFIX": ".macos.editor.arm64",
+    "PROGSUFFIX_WRAP": ".macos.editor.arm64.console",
+    "PSPAWN": "<<non-serializable: function>>",
+    "RANLIB": "ranlib",
+    "RANLIBCOM": "$RANLIB $RANLIBFLAGS $TARGET",
+    "RANLIBCOMSTR": "\u001b[34mRanlib Library \u001b[1m$TARGET\u001b[22;23;24;29m ...\u001b[0m",
+    "RANLIBFLAGS": [],
+    "RCCOMSTR": "\u001b[34mCreating Compiled Resource \u001b[1m$TARGET\u001b[22;23;24;29m ...\u001b[0m",
+    "RCFLAGS": [],
+    "RDirs": "<<non-serializable: Variable_Method_Caller>>",
+    "RMIC": "rmic",
+    "RMICCOM": "$RMIC $RMICFLAGS -d ${TARGET.attributes.java_lookupdir} -classpath ${SOURCE.attributes.java_classdir} ${SOURCES.attributes.java_classname}",
+    "RMICFLAGS": [],
+    "RPCGEN": "rpcgen",
+    "RPCGENCLIENTFLAGS": [],
+    "RPCGENFLAGS": [],
+    "RPCGENHEADERFLAGS": [],
+    "RPCGENSERVICEFLAGS": [],
+    "RPCGENXDRFLAGS": [],
+    "SCANNERS": [
+        "<<non-serializable: ScannerBase>>"
+    ],
+    "SHCC": "$CC",
+    "SHCCCOM": "$SHCC -o $TARGET -c $SHCFLAGS $SHCCFLAGS $_CCCOMCOM $SOURCES",
+    "SHCCCOMSTR": "\u001b[34mCompiling shared \u001b[1m$SOURCE\u001b[22;23;24;29m ...\u001b[0m",
+    "SHCCFLAGS": [
+        "$CCFLAGS",
+        "-fPIC"
+    ],
+    "SHCFLAGS": [
+        "$CFLAGS"
+    ],
+    "SHCXX": "$CXX",
+    "SHCXXCOM": "$SHCXX -o $TARGET -c $SHCXXFLAGS $SHCCFLAGS $_CCCOMCOM $SOURCES",
+    "SHCXXCOMSTR": "\u001b[34mCompiling shared \u001b[1m$SOURCE\u001b[22;23;24;29m ...\u001b[0m",
+    "SHCXXFLAGS": [
+        "$CXXFLAGS"
+    ],
+    "SHDC": "$DC",
+    "SHDCOM": "$DC $_DINCFLAGS $_DVERFLAGS $_DDEBUGFLAGS $_DFLAGS $_DI_FLAGS -c -fPIC -of$TARGET $SOURCES",
+    "SHDLINK": "$DC",
+    "SHDLINKCOM": "$DLINK -of$TARGET $SHDLINKFLAGS $__SHDLIBVERSIONFLAGS $__DRPATH $SOURCES $_DLIBDIRFLAGS $_DLIBFLAGS",
+    "SHDLINKFLAGS": [
+        "$DLINKFLAGS",
+        "-shared",
+        "-defaultlib=libphobos2.so"
+    ],
+    "SHELL": "sh",
+    "SHF03": "$F03",
+    "SHF03COM": "$SHF03 -o $TARGET -c $FORTRANCOMMONFLAGS $SHF03FLAGS $_F03INCFLAGS $_FORTRANMODFLAG $SOURCES",
+    "SHF03FLAGS": [
+        "$F03FLAGS",
+        "-fPIC"
+    ],
+    "SHF03PPCOM": "$SHF03 -o $TARGET -c $FORTRANCOMMONFLAGS $SHF03FLAGS $CPPFLAGS $_CPPDEFFLAGS $_F03INCFLAGS $_FORTRANMODFLAG $SOURCES",
+    "SHF08": "$F08",
+    "SHF08COM": "$SHF08 -o $TARGET -c $FORTRANCOMMONFLAGS $SHF08FLAGS $_F08INCFLAGS $_FORTRANMODFLAG $SOURCES",
+    "SHF08FLAGS": [
+        "$F08FLAGS",
+        "-fPIC"
+    ],
+    "SHF08PPCOM": "$SHF08 -o $TARGET -c $FORTRANCOMMONFLAGS $SHF08FLAGS $CPPFLAGS $_CPPDEFFLAGS $_F08INCFLAGS $_FORTRANMODFLAG $SOURCES",
+    "SHF77": "$F77",
+    "SHF77COM": "$SHF77 -o $TARGET -c $FORTRANCOMMONFLAGS $SHF77FLAGS $_F77INCFLAGS $SOURCES",
+    "SHF77FLAGS": [
+        "$F77FLAGS",
+        "-fPIC"
+    ],
+    "SHF77PPCOM": "$SHF77 -o $TARGET -c $FORTRANCOMMONFLAGS $SHF77FLAGS $CPPFLAGS $_CPPDEFFLAGS $_F77INCFLAGS $SOURCES",
+    "SHF90": "$F90",
+    "SHF90COM": "$SHF90 -o $TARGET -c $FORTRANCOMMONFLAGS $SHF90FLAGS $_F90INCFLAGS $_FORTRANMODFLAG $SOURCES",
+    "SHF90FLAGS": [
+        "$F90FLAGS",
+        "-fPIC"
+    ],
+    "SHF90PPCOM": "$SHF90 -o $TARGET -c $FORTRANCOMMONFLAGS $SHF90FLAGS $CPPFLAGS $_CPPDEFFLAGS $_F90INCFLAGS $_FORTRANMODFLAG $SOURCES",
+    "SHF95": "$F95",
+    "SHF95COM": "$SHF95 -o $TARGET -c $FORTRANCOMMONFLAGS $SHF95FLAGS $_F95INCFLAGS $_FORTRANMODFLAG $SOURCES",
+    "SHF95FLAGS": [
+        "$F95FLAGS",
+        "-fPIC"
+    ],
+    "SHF95PPCOM": "$SHF95 -o $TARGET -c $FORTRANCOMMONFLAGS $SHF95FLAGS $CPPFLAGS $_CPPDEFFLAGS $_F95INCFLAGS $_FORTRANMODFLAG $SOURCES",
+    "SHFORTRAN": "$FORTRAN",
+    "SHFORTRANCOM": "$SHFORTRAN -o $TARGET -c $FORTRANCOMMONFLAGS $SHFORTRANFLAGS $_FORTRANINCFLAGS $_FORTRANMODFLAG $SOURCES",
+    "SHFORTRANFLAGS": [
+        "$FORTRANFLAGS",
+        "-fPIC"
+    ],
+    "SHFORTRANPPCOM": "$SHFORTRAN -o $TARGET -c $FORTRANCOMMONFLAGS $SHFORTRANFLAGS $CPPFLAGS $_CPPDEFFLAGS $_FORTRANINCFLAGS $_FORTRANMODFLAG $SOURCES",
+    "SHLIBEMITTER": [
+        "<<non-serializable: function>>",
+        "<<non-serializable: function>>",
+        "<<non-serializable: function>>"
+    ],
+    "SHLIBNAME": "${_get_shlib_dir}${SHLIBPREFIX}$_get_shlib_stem${_SHLIBSUFFIX}",
+    "SHLIBPREFIX": "$LIBPREFIX",
+    "SHLIBSONAMEFLAGS": "-Wl,-soname=$_SHLIBSONAME",
+    "SHLIBSUFFIX": ".macos.editor.arm64.dylib",
+    "SHLIB_NOVERSION_SYMLINK": "${_get_shlib_dir}${SHLIBPREFIX}$_get_shlib_stem${SHLIBSUFFIX}",
+    "SHLIB_SONAME_SYMLINK": "${_get_shlib_dir}$_SHLIBSONAME",
+    "SHLINK": "$LINK",
+    "SHLINKCOM": "$SHLINK -o $TARGET $SHLINKFLAGS $__SHLIBVERSIONFLAGS $__RPATH $SOURCES $_LIBDIRFLAGS $_LIBFLAGS $_FRAMEWORKPATH $_FRAMEWORKS $FRAMEWORKSFLAGS",
+    "SHLINKCOMSTR": "\u001b[34mLinking Shared Library \u001b[1m$TARGET\u001b[22;23;24;29m ...\u001b[0m",
+    "SHLINKFLAGS": [
+        "$LINKFLAGS",
+        "-dynamiclib"
+    ],
+    "SHOBJPREFIX": "",
+    "SHOBJSUFFIX": ".os",
+    "SMARTLINK": "<<non-serializable: function>>",
+    "SPAWN": "<<non-serializable: function>>",
+    "STATIC_AND_SHARED_OBJECTS_ARE_THE_SAME": 0,
+    "SUBSTFILEPREFIX": "",
+    "SUBSTFILESUFFIX": "",
+    "TAR": "tar",
+    "TARCOM": "$TAR $TARFLAGS -f $TARGET $SOURCES",
+    "TARFLAGS": [
+        "-c"
+    ],
+    "TARGET_ARCH": null,
+    "TARGET_OS": null,
+    "TARSUFFIX": ".tar",
+    "TEMPFILE": "<<non-serializable: type>>",
+    "TEMPFILEARGESCFUNC": "<<non-serializable: function>>",
+    "TEMPFILEARGJOIN": " ",
+    "TEMPFILEPREFIX": "@",
+    "TEXTFILEPREFIX": "",
+    "TEXTFILESUFFIX": ".txt",
+    "TOOLS": [
+        "default",
+        "applelink",
+        "gcc",
+        "g++",
+        "gfortran",
+        "asm",
+        "ar",
+        "dmd",
+        "m4",
+        "filesystem",
+        "lex",
+        "yacc",
+        "rpcgen",
+        "jar",
+        "javac",
+        "rmic",
+        "tar",
+        "zip",
+        "textfile"
+    ],
+    "WARNLEVEL": "-Wall",
+    "YACC": "bison",
+    "YACCCOM": "$YACC $YACCFLAGS $_YACC_HEADER $_YACC_GRAPH -o $TARGET $SOURCES",
+    "YACCFLAGS": [],
+    "YACCHFILESUFFIX": ".h",
+    "YACCHXXFILESUFFIX": ".hpp",
+    "YACCVCGFILESUFFIX": ".gv",
+    "YACC_GRAPH_FILE": "",
+    "YACC_GRAPH_FILE_SUFFIX": "$YACCVCGFILESUFFIX",
+    "YACC_HEADER_FILE": "",
+    "ZIP": "zip",
+    "ZIPCOM": "<<non-serializable: FunctionAction>>",
+    "ZIPCOMPRESSION": 8,
+    "ZIPCOMSTR": "\u001b[34mArchiving \u001b[1m$TARGET\u001b[22;23;24;29m ...\u001b[0m",
+    "ZIPFLAGS": [],
+    "ZIPROOT": [],
+    "ZIPSUFFIX": ".zip",
+    "_APPLELINK_COMPATIBILITY_VERSION": "<<non-serializable: function>>",
+    "_APPLELINK_CURRENT_VERSION": "<<non-serializable: function>>",
+    "_CCCOMCOM": "$CPPFLAGS $_CPPDEFFLAGS $_CPPINCFLAGS $_FRAMEWORKPATH",
+    "_CPPDEFFLAGS": "${_defines(CPPDEFPREFIX, CPPDEFINES, CPPDEFSUFFIX, __env__, TARGET, SOURCE)}",
+    "_CPPINCFLAGS": "${_concat(INCPREFIX, CPPPATH, INCSUFFIX, __env__, RDirs, TARGET, SOURCE, affect_signature=False)}",
+    "_DDEBUGFLAGS": "${_concat(DDEBUGPREFIX, DDEBUG, DDEBUGSUFFIX, __env__)}",
+    "_DFLAGS": "${_concat(DFLAGPREFIX, DFLAGS, DFLAGSUFFIX, __env__)}",
+    "_DINCFLAGS": "${_concat(DINCPREFIX, DPATH, DINCSUFFIX, __env__, RDirs, TARGET, SOURCE)}",
+    "_DI_FLAGS": "${DI_FILE_DIR and DI_FILE_DIR_PREFIX+DI_FILE_DIR+DI_FILE_DIR_SUFFFIX}",
+    "_DLIBDIRFLAGS": "${_concat(DLIBDIRPREFIX, LIBPATH, DLIBDIRSUFFIX, __env__, RDirs, TARGET, SOURCE)}",
+    "_DLIBFLAGS": "${_stripixes(DLIBLINKPREFIX, LIBS, DLIBLINKSUFFIX, LIBPREFIXES, LIBSUFFIXES,  __env__, LIBLITERALPREFIX)}",
+    "_DRPATH": "${_concat(DRPATHPREFIX, RPATH, DRPATHSUFFIX, __env__)}",
+    "_DVERFLAGS": "${_concat(DVERPREFIX, DVERSIONS, DVERSUFFIX, __env__)}",
+    "_F03INCFLAGS": "${_concat(INCF03PREFIX, F03PATH, INCF03SUFFIX, __env__, RDirs, TARGET, SOURCE, affect_signature=False)}",
+    "_F08INCFLAGS": "${_concat(INCF08PREFIX, F08PATH, INCF08SUFFIX, __env__, RDirs, TARGET, SOURCE, affect_signature=False)}",
+    "_F77INCFLAGS": "${_concat(INCF77PREFIX, F77PATH, INCF77SUFFIX, __env__, RDirs, TARGET, SOURCE, affect_signature=False)}",
+    "_F90INCFLAGS": "${_concat(INCF90PREFIX, F90PATH, INCF90SUFFIX, __env__, RDirs, TARGET, SOURCE, affect_signature=False)}",
+    "_F95INCFLAGS": "${_concat(INCF95PREFIX, F95PATH, INCF95SUFFIX, __env__, RDirs, TARGET, SOURCE, affect_signature=False)}",
+    "_FORTRANINCFLAGS": "${_concat(INCFORTRANPREFIX, FORTRANPATH, INCFORTRANSUFFIX, __env__, RDirs, TARGET, SOURCE, affect_signature=False)}",
+    "_FORTRANMODFLAG": "$( ${_concat(FORTRANMODDIRPREFIX, FORTRANMODDIR, FORTRANMODDIRSUFFIX, __env__, RDirs, TARGET, SOURCE)} $)",
+    "_FRAMEWORKPATH": "${_concat(FRAMEWORKPATHPREFIX, FRAMEWORKPATH, \"\", __env__, RDirs)}",
+    "_FRAMEWORKS": "${_concat(\"-framework \", FRAMEWORKS, \"\", __env__)}",
+    "_JARCOM": "$JAR $_JARFLAGS $TARGET $_JARMANIFEST $_JARSOURCES",
+    "_JARFLAGS": "<<non-serializable: function>>",
+    "_JARMANIFEST": "<<non-serializable: function>>",
+    "_JARSOURCES": "<<non-serializable: function>>",
+    "_JAVABOOTCLASSPATH": "${_javapathopt(\"-bootclasspath\", \"JAVABOOTCLASSPATH\")} ",
+    "_JAVACCOM": "$JAVAC $JAVACFLAGS $_JAVABOOTCLASSPATH $_JAVAPROCESSORPATH $_JAVACLASSPATH -d ${TARGET.attributes.java_classdir} $_JAVASOURCEPATH $SOURCES",
+    "_JAVACLASSPATH": "${_javapathopt(\"-classpath\", \"JAVACLASSPATH\")} ",
+    "_JAVAPROCESSORPATH": "${_javapathopt(\"-processorpath\", \"JAVAPROCESSORPATH\")} ",
+    "_JAVASOURCEPATH": "${_javapathopt(\"-sourcepath\", \"JAVASOURCEPATH\", \"_JAVASOURCEPATHDEFAULT\")} ",
+    "_JAVASOURCEPATHDEFAULT": "${TARGET.attributes.java_sourcedir}",
+    "_LDMODULESONAME": "<<non-serializable: function>>",
+    "_LDMODULESOVERSION": "<<non-serializable: function>>",
+    "_LDMODULESUFFIX": "${LDMODULESUFFIX}${_LDMODULEVERSION}",
+    "_LDMODULEVERSION": "<<non-serializable: function>>",
+    "_LDMODULEVERSIONFLAGS": "$_APPLELINK_CURRENT_VERSION $_APPLELINK_COMPATIBILITY_VERSION ",
+    "_LEX_HEADER": "${LEX_HEADER_FILE and \"--header-file=\" + str(LEX_HEADER_FILE)}",
+    "_LEX_TABLES": "${LEX_TABLES_FILE and \"--tables-file=\" + str(LEX_TABLES_FILE)}",
+    "_LIBDIRFLAGS": "${_concat(LIBDIRPREFIX, LIBPATH, LIBDIRSUFFIX, __env__, RDirs, TARGET, SOURCE, affect_signature=False)}",
+    "_LIBFLAGS": "${_stripixes(LIBLINKPREFIX, LIBS, LIBLINKSUFFIX, LIBPREFIXES, LIBSUFFIXES, __env__, LIBLITERALPREFIX)}",
+    "_SHDLIBVERSIONFLAGS": "$SHDLIBVERSIONFLAGS -L-soname=$_SHLIBSONAME",
+    "_SHLIBSONAME": "<<non-serializable: function>>",
+    "_SHLIBSOVERSION": "<<non-serializable: function>>",
+    "_SHLIBSUFFIX": "${_SHLIBVERSION}${SHLIBSUFFIX}",
+    "_SHLIBVERSION": "${SHLIBVERSION and '.'+SHLIBVERSION or ''}",
+    "_SHLIBVERSIONFLAGS": "$_APPLELINK_CURRENT_VERSION $_APPLELINK_COMPATIBILITY_VERSION ",
+    "_YACC_GRAPH": "${YACC_GRAPH_FILE and \"--graph=\" + str(YACC_GRAPH_FILE)}",
+    "_YACC_HEADER": "${YACC_HEADER_FILE and \"--header=\" + str(YACC_HEADER_FILE)}",
+    "__DRPATH": "$_DRPATH",
+    "__DSHLIBVERSIONFLAGS": "${__libversionflags(__env__,\"DSHLIBVERSION\",\"_DSHLIBVERSIONFLAGS\")}",
+    "__LDMODULEVERSIONFLAGS": "${__lib_either_version_flag(__env__,\"LDMODULEVERSION\",\"_APPLELINK_CURRENT_VERSION\", \"_LDMODULEVERSIONFLAGS\")}",
+    "__RPATH": "$_RPATH",
+    "__SHLIBVERSIONFLAGS": "${__lib_either_version_flag(__env__,\"SHLIBVERSION\",\"_APPLELINK_CURRENT_VERSION\", \"_SHLIBVERSIONFLAGS\")}",
+    "__lib_either_version_flag": "<<non-serializable: function>>",
+    "__libversionflags": "<<non-serializable: function>>",
+    "_concat": "<<non-serializable: function>>",
+    "_defines": "<<non-serializable: function>>",
+    "_get_ldmodule_stem": "<<non-serializable: function>>",
+    "_get_shlib_dir": "<<non-serializable: function>>",
+    "_get_shlib_stem": "<<non-serializable: function>>",
+    "_javapathopt": "<<non-serializable: type>>",
+    "_stripixes": "<<non-serializable: function>>",
+    "accesskit": true,
+    "accesskit_sdk_path": "",
+    "angle_libs": "",
+    "arch": "arm64",
+    "brotli": true,
+    "build_profile": "",
+    "builtin_brotli": true,
+    "builtin_certs": true,
+    "builtin_clipper2": true,
+    "builtin_embree": true,
+    "builtin_enet": true,
+    "builtin_freetype": true,
+    "builtin_glslang": true,
+    "builtin_graphite": true,
+    "builtin_harfbuzz": true,
+    "builtin_icu4c": true,
+    "builtin_libjpeg_turbo": true,
+    "builtin_libogg": true,
+    "builtin_libpng": true,
+    "builtin_libtheora": true,
+    "builtin_libvorbis": true,
+    "builtin_libwebp": true,
+    "builtin_mbedtls": true,
+    "builtin_miniupnpc": true,
+    "builtin_msdfgen": true,
+    "builtin_openxr": true,
+    "builtin_pcre2": true,
+    "builtin_pcre2_with_jit": true,
+    "builtin_recastnavigation": true,
+    "builtin_rvo2_2d": true,
+    "builtin_rvo2_3d": true,
+    "builtin_sdl": true,
+    "builtin_wslay": true,
+    "builtin_xatlas": true,
+    "builtin_zlib": true,
+    "builtin_zstd": true,
+    "bundle_sign_identity": "-",
+    "cache_limit": "0",
+    "cache_path": "",
+    "compiledb": false,
+    "custom_modules": "",
+    "custom_modules_recursive": true,
+    "d3d12": false,
+    "debug_paths_relative": false,
+    "debug_symbols": false,
+    "deprecated": true,
+    "dev_build": false,
+    "dev_mode": false,
+    "disable_3d": false,
+    "disable_advanced_gui": false,
+    "disable_exceptions": true,
+    "disable_navigation_2d": false,
+    "disable_navigation_3d": false,
+    "disable_physics_2d": false,
+    "disable_physics_3d": false,
+    "disable_xr": false,
+    "engine_update_check": true,
+    "extra_suffix": "",
+    "fast_unsafe": false,
+    "generate_bundle": false,
+    "graphite": true,
+    "import_env_vars": "",
+    "lto": "none",
+    "macports_clang": "no",
+    "metal": true,
+    "minimp3_extra_formats": false,
+    "minizip": true,
+    "module_astcenc_enabled": true,
+    "module_basis_universal_enabled": true,
+    "module_bcdec_enabled": true,
+    "module_betsy_enabled": true,
+    "module_bmp_enabled": true,
+    "module_camera_enabled": true,
+    "module_csg_enabled": true,
+    "module_cvtt_enabled": true,
+    "module_dds_enabled": true,
+    "module_enet_enabled": true,
+    "module_etcpak_enabled": true,
+    "module_fbx_enabled": true,
+    "module_freetype_enabled": true,
+    "module_gdscript_enabled": true,
+    "module_glslang_enabled": true,
+    "module_gltf_enabled": true,
+    "module_godot_physics_2d_enabled": true,
+    "module_godot_physics_3d_enabled": true,
+    "module_gridmap_enabled": true,
+    "module_hdr_enabled": true,
+    "module_interactive_music_enabled": true,
+    "module_jolt_physics_enabled": true,
+    "module_jpg_enabled": true,
+    "module_jsonrpc_enabled": true,
+    "module_ktx_enabled": true,
+    "module_lightmapper_rd_enabled": true,
+    "module_mbedtls_enabled": true,
+    "module_meshoptimizer_enabled": true,
+    "module_minimp3_enabled": true,
+    "module_mobile_vr_enabled": true,
+    "module_mono_enabled": false,
+    "module_msdfgen_enabled": true,
+    "module_multiplayer_enabled": true,
+    "module_navigation_2d_enabled": true,
+    "module_navigation_3d_enabled": true,
+    "module_noise_enabled": true,
+    "module_ogg_enabled": true,
+    "module_openxr_enabled": true,
+    "module_raycast_enabled": true,
+    "module_regex_enabled": true,
+    "module_svg_enabled": true,
+    "module_text_server_adv_enabled": true,
+    "module_text_server_fb_enabled": false,
+    "module_tga_enabled": true,
+    "module_theora_enabled": true,
+    "module_tinyexr_enabled": true,
+    "module_upnp_enabled": true,
+    "module_vhacd_enabled": true,
+    "module_vorbis_enabled": true,
+    "module_webp_enabled": true,
+    "module_webrtc_enabled": true,
+    "module_websocket_enabled": true,
+    "module_webxr_enabled": true,
+    "module_xatlas_unwrap_enabled": true,
+    "module_zip_enabled": true,
+    "modules_enabled_by_default": true,
+    "ninja": false,
+    "ninja_auto_run": true,
+    "ninja_file": "build.ninja",
+    "no_editor_splash": true,
+    "num_jobs": "",
+    "object_prefix": "",
+    "opengl3": true,
+    "optimize": "speed_trace",
+    "osxcross_sdk": "darwin16",
+    "platform": "macos",
+    "precision": "single",
+    "production": false,
+    "progress": true,
+    "redirect_build_objects": true,
+    "scu_build": false,
+    "scu_limit": "0",
+    "sdl": true,
+    "separate_debug_symbols": false,
+    "steamapi": false,
+    "strict_checks": false,
+    "supported": [
+        "metal",
+        "mono"
+    ],
+    "system_certs_path": "",
+    "target": "editor",
+    "tests": false,
+    "threads": true,
+    "use_asan": false,
+    "use_coverage": false,
+    "use_precise_math_checks": false,
+    "use_tsan": false,
+    "use_ubsan": false,
+    "use_volk": false,
+    "verbose": false,
+    "vsproj": false,
+    "vsproj_name": "godot",
+    "vulkan": false,
+    "vulkan_sdk_path": "",
+    "warnings": "all",
+    "werror": false,
+    "x86_libtheora_opt_gcc": false,
+    "x86_libtheora_opt_vc": false,
+    "xaudio2": false
+}

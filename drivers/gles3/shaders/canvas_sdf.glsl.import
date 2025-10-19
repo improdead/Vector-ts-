@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://3x26olwu7oef"
+path="res://.godot/imported/canvas_sdf.glsl-84087d91625980cb155aa0ed75ef7c2a.res"
+
+[deps]
+
+source_file="res://drivers/gles3/shaders/canvas_sdf.glsl"
+dest_files=["res://.godot/imported/canvas_sdf.glsl-84087d91625980cb155aa0ed75ef7c2a.res"]
+
+[params]
+

@@ -1,0 +1,5 @@
+# Ignore Godot engine source modules from project import/extension scanning
+# This prevents the editor from trying to load incomplete text server GDExtensions under res://modules
+
+# Hide Godot engine modules source from FileSystem dock
+
